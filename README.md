@@ -1,5 +1,11 @@
 # my favourite quotes
+```
+Focus on the wrong things, and you may live in hell even in the midst of heaven.
 
+Focus on the right things, and you may find peace even in the midst of hell.
+
+Even aboard a sinking ship, the mind may dwell on the terror of death or the beauty of having lived.
+```
 ```
 "Modern education system was designed to produce complacent factory workers. Schools thus became in some respects like factories, but not necessarily because they were mimicking factories, or preparing children to work in factories. Rather, both the workplace and the schools, as well as other nineteenth-century institutions, were partaking of the same ethos of efficiency, manipulation, and mastery."
 - Carl Kaestle, 1983
