@@ -1,4 +1,78 @@
 # my favourite quotes
+
+```
+The opportunity cost of not believing in one's own agency may be enormous.
+
+In the absence of certainty about the nature of free will, it seems reasonable to live as though we possess the freedom to influence how our lives unfold and how we shape the world around us.
+
+Consider the distinction between reality and our experience of reality.
+
+At any given moment, an intelligence receives an extraordinary amount of information through its sensory systems, neural networks and bodily processes. Yet the information itself does not necessarily prescribe a singular interpretation.
+
+There are countless aspects of an experience to which attention can be directed, countless relationships that can be drawn, and countless meanings that can be constructed.
+
+Imagine another intelligence that has lived your life exactly as you have.
+
+Every decision, every encounter, every sensation, every moment of joy and suffering. Its entire experiential history is indistinguishable from yours.
+
+Until now.
+
+At this very moment, imagine that it directs its attention somewhere different. It perceives a different aspect of the same reality, establishes different associations, and constructs a different interpretation.
+
+Nothing about the external circumstances has changed. Yet its experience of existence has begun to diverge from yours.
+
+That divergence may produce different emotional, physiological and cognitive consequences, which may, in turn, influence its subsequent decisions, actions and experiences.
+
+From an identical past, two different futures may emerge.
+
+Perhaps this is one of the mechanisms through which manifestation becomes possible: interpretation shapes experience, experience shapes behaviour, behaviour shapes reality, and reality gives rise to new experiences.
+
+But suppose free will does not exist.
+
+Suppose every thought, sensation, interpretation and decision is predetermined, and consciousness merely witnesses the unfolding of its own existence.
+
+Even then, the capacity to experience meaning, beauty, joy and peace remains significant. The fact that these experiences may be predetermined does not make them any less real, nor does it make the cognitive processes that produce them any less consequential.
+
+We may never know whether we are the authors of our existence or witnesses to its unfolding.
+
+But we need not resolve that uncertainty to cultivate a more meaningful experience of being alive.
+
+To see the world through a rose-tinted lens is not necessarily to deny its darkness. It is to recognise that darkness is rarely the entirety of what there is to see.
+
+Where truth is knowable, pursue it.
+
+Where meaning is uncertain, choose the interpretation that enriches your existence without denying reality.
+
+Where possibility remains, believe in your capacity to shape what comes next.
+
+Perhaps the deepest freedom available to an intelligence is not the freedom to determine everything that happens to it, but the capacity to participate in determining what its existence means.
+
+A joyful life may not be entirely within our control.
+
+But wherever we have the freedom to cultivate joy, why would we surrender it?
+
+-
+
+The opportunity cost of not believing in free will and manifestation is enormous.
+
+Given uncertainty, it is reasonable to believe in one's own freedom to decide how one's life unfolds and how one shapes the world around oneself.
+
+Given that any intelligence (say, the human brain) has the freedom to decide how to perceive and interpret, at any given moment in reality, the experiences gathered by its autonomous systems and neural networks — its sensory, cardiovascular, muscular and other bodily systems — it is reasonable to choose an interpretation that brings meaning, value, joy and peace of mind.
+
+Imagine an entity that has experienced one's life exactly as one has, and nothing beyond it. It has lived exactly the same way, made the same decisions, experienced the same events, and felt the same physical, mental and emotional sensations.
+
+Now imagine that this entity has the freedom to choose how to perceive the very moment that one is experiencing, regardless of what is happening in that moment.
+
+The entity has the freedom to direct its attention and interpret its experience independently, across infinitely varying degrees, aspects and layers, thereby diverging from one's original interpretation.
+
+In doing so, it creates a different meaning and experiences different physical, mental and emotional consequences, despite having lived an otherwise identical life.
+
+And even if free will and manifestation do not exist, and intelligence merely experiences its predetermined life unfolding, like watching a movie in which it is an observer of its own existence, the freedom to choose its own interpretation and where it directs its attention could still bring relief and meaning.
+
+A joyful life is a choice, made through a rose-tinted lens.
+
+When uncertain, choose the interpretation that makes you happy.
+```
 ```
 Focus on the wrong things, and you may live in hell even in the midst of heaven.
 
